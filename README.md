@@ -5,7 +5,7 @@ TypeScript library on `@solana/kit`, with public test vectors and an x402 module
 that pay.
 
 **Runs on Solana devnet:** [the recorded run](docs/devnet-run/README.md), 15 scenes, 7 transactions
-sent, every blocked scene refused before signing. Video: not published yet.
+sent, every blocked scene refused before signing.
 
 A devnet proof of concept. It has not been audited. Do not use it to protect mainnet funds.
 
